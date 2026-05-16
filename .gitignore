@@ -1,0 +1,34 @@
+# Local environment files and secrets
+.env
+.env.*
+docker-compose-env/.env
+docker-compose-env/.env.*
+
+# Local tooling and alternate git directory used in this sandbox
+.agents/
+.codex
+.git-real/
+
+# Temporary planning/context notes
+README1.md
+README2.md
+
+# Keep sanitized examples versioned
+!.env.example
+!.env.*.example
+!docker-compose-env/.env.example
+!docker-compose-env/.env.*.example
+
+# Build outputs
+target/
+app/target/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+tmp/
+temp/

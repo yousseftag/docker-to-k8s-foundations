@@ -1,0 +1,26 @@
+# Git metadata
+.git
+.gitignore
+
+# Local build outputs
+target
+
+# IDE/editor files
+.idea
+.vscode
+*.iml
+
+# Logs/temp files
+*.log
+tmp
+temp
+
+# Local environment/secrets
+.env
+.env.*
+!.env.example
+!.env.api.example
+!.env.mysql.example
+
+# Docker/runtime overrides
+docker-compose.override.yml
