@@ -9,10 +9,6 @@ docker-compose-env/.env.*
 .codex
 .git-real/
 
-# Temporary planning/context notes
-README1.md
-README2.md
-
 # Keep sanitized examples versioned
 !.env.example
 !.env.*.example
